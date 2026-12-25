@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="palette_red">#FB4E4E</color>
+    <color name="palette_orange">#FBB650</color>
+    <color name="palette_yellow">#EBDC2A</color>
+    <color name="palette_green">#75E71D</color>
+    <color name="palette_dark_green">#3EB136</color>
+    <color name="palette_teal">#80EFE5</color>
+    <color name="palette_blue">#79B7EB</color>
+    <color name="palette_dark_blue">#606DE7</color>
+    <color name="palette_indigo">#8677C3</color>
+    <color name="palette_purple">#A742B4</color>
+    <color name="palette_pink">#FFFF75E4</color>
+
+    <integer-array name="palette">
+        <item>@color/palette_red</item>
+        <item>@color/palette_orange</item>
+        <item>@color/palette_yellow</item>
+        <item>@color/palette_green</item>
+        <item>@color/palette_dark_green</item>
+        <item>@color/palette_teal</item>
+        <item>@color/palette_blue</item>
+        <item>@color/palette_dark_blue</item>
+        <item>@color/palette_indigo</item>
+        <item>@color/palette_purple</item>
+        <item>@color/palette_pink</item>
+    </integer-array>
+</resources>
